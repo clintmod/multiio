@@ -7,7 +7,7 @@ Gem::Specification.new do |spec|
   spec.name          = "multiio"
   spec.version       = Multiio::VERSION
   spec.authors       = ["Clint M"]
-  spec.email         = ["cmodien@gmail.com"]
+  spec.email         = ["188043+clintmod@users.noreply.github.com"]
 
   spec.summary       = "Delegates to Multiple IO sources (e.g. STDOUT, File)"
   spec.description   = "Delegates to Multiple IO sources (e.g. STDOUT, File)"
